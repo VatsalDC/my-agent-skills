@@ -1,7 +1,7 @@
 ---
-  name: ux-motion
-  description: Use when building or reviewing UI animation, transitions, hover and press states, menus, modals, toasts, drag interactions, or any interface where something moves. Applies 20 animation and UX principles (squash and stretch through frequency of use) with concrete timings, easings and sizes, and flags where a design breaks them.
-  ---
+name: ux-motion
+description: Use when building or reviewing UI animation, transitions, hover and press states, menus, modals, toasts, drag interactions, or any interface where something moves. Applies 20 animation and UX principles (squash and stretch through frequency of use) with concrete timings, easings and sizes, and flags where a design breaks them.
+---
 
   # UX motion: 20 principles
 
