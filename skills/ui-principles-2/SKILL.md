@@ -1,7 +1,7 @@
 ---
   name: ui-principles-2
   description: Use when building or reviewing carousels, lists that reorder, loading and waiting states, delete flows, tooltips, onboarding checklists, screen transitions, address and phone forms, bottom sheets, pricing pages, settings or any screen people tap and wait on. Applies 19 UX principles (scroll snap through aesthetic-usability) with concrete sizes, timings and thresholds, and flags where a design breaks them.
-  ---
+---
 
   # UI principles: part 3
 
