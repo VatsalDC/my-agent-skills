@@ -1,7 +1,7 @@
 ---
   name: ui-principles
   description: Use when building or reviewing UI layouts, loading states, forms, drag and drop, menus, modals, toasts, progress, carousels, scrolling or any screen people tap and wait on. Applies 19 UX principles (visual stability through toast stacking) with concrete sizes, timings and thresholds, and flags where a design breaks them.
-  ---
+---
 
   # UI principles: 19 more
 
